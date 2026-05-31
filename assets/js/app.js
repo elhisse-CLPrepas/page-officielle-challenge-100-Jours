@@ -28,7 +28,7 @@ function updateCountdown() {
       minutes: "00",
       seconds: "00"
     });
-    setCountdownMessage("La cloture des inscriptions est atteinte. La seance de lancement est prevue a 19:00 GMT+1.");
+    setCountdownMessage("La clôture des inscriptions est atteinte. La séance de lancement est prévue à 19:00 GMT+1.");
     return;
   }
 
@@ -44,7 +44,7 @@ function updateCountdown() {
     minutes: formatNumber(minutes),
     seconds: formatNumber(seconds)
   });
-  setCountdownMessage("La liste des candidats sera declaree bientot.");
+  setCountdownMessage("La liste des candidats sera déclarée bientôt.");
 }
 
 updateCountdown();
